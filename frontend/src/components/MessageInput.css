@@ -1,0 +1,156 @@
+.message-input-container {
+  border-top: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  padding: 1rem;
+}
+
+.message-input-form {
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+.message-input-wrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  transition: border-color 0.2s ease;
+}
+
+.message-input-wrapper:focus-within {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.message-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  resize: none;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #374151;
+  min-height: 24px;
+  max-height: 200px;
+}
+
+.message-input::placeholder {
+  color: #9ca3af;
+}
+
+.message-input:disabled {
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.message-input-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.file-upload-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  color: #6b7280;
+}
+
+.file-upload-label:hover {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.file-upload-label:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.file-upload-icon {
+  pointer-events: none;
+}
+
+.send-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.send-button:hover:not(:disabled) {
+  background-color: #2563eb;
+  transform: scale(1.05);
+}
+
+.send-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.message-input-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+  padding: 0 0.25rem;
+}
+
+.character-count {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.input-hint {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .message-input-container {
+    padding: 0.75rem;
+  }
+  
+  .message-input-wrapper {
+    padding: 0.5rem;
+  }
+  
+  .message-input-actions {
+    gap: 0.25rem;
+  }
+  
+  .file-upload-label,
+  .send-button {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .message-input-footer {
+    flex-direction: column;
+    gap: 0.25rem;
+    align-items: flex-start;
+  }
+}
+
+
+
+
