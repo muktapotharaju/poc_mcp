@@ -126,3 +126,4 @@ def log_performance(logger: logging.Logger, operation: str, duration: float,
     logger.info(f"Performance - {operation}: {duration:.3f}s{details_str}")
 
 
+

@@ -55,3 +55,4 @@ async def receive_frontend_log(log_entry: FrontendLogEntry):
         raise HTTPException(status_code=500, detail="Failed to log frontend message")
 
 
+
